@@ -1,1 +1,1 @@
-Welcome to the homepage wiki!
+Well, without further ado, [**Résumé**](Résumé) **is what you want**.
